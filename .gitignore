@@ -1,0 +1,19 @@
+# Block the entire virtual environment folder
+venv/
+.venv/
+env/
+
+# Block the raw dataset folder/file
+data/
+*.csv
+
+# Block compiled Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Block serialized model binary files
+models/
+*.pkl
